@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 40px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #f5f7fb;
+}
+
+
+/* ================================
+   ALERT BANNER
+================================ */
+
+.alert-banner {
+  width: min(90%, 520px);
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 16px 18px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  border: 1px solid rgba(34, 197, 94, 0.25);
+
+  border-radius: 16px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  animation: bannerIn 0.5s ease-out;
+
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+
+/* ================================
+   ICON
+================================ */
+
+.alert-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #22c55e,
+    #16a34a
+  );
+
+  font-size: 20px;
+  font-weight: bold;
+
+  box-shadow:
+    0 6px 18px rgba(34, 197, 94, 0.3);
+
+  animation: iconPop 0.5s ease-out;
+}
+
+
+/* ================================
+   CONTENT
+================================ */
+
+.alert-content {
+  flex: 1;
+}
+
+.alert-title {
+  margin-bottom: 4px;
+
+  color: #111827;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.alert-message {
+  color: #6b7280;
+
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+
+/* ================================
+   CLOSE BUTTON
+================================ */
+
+.close-btn {
+  width: 32px;
+  height: 32px;
+
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(0, 0, 0, 0.05);
+
+  color: #6b7280;
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.close-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+
+  transform: rotate(90deg);
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes bannerIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(-25px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+}
+
+
+@keyframes iconPop {
+
+  0% {
+    transform: scale(0);
+  }
+
+  70% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 500px) {
+
+  .alert-banner {
+    width: 92%;
+
+    padding: 14px;
+
+    gap: 11px;
+  }
+
+  .alert-icon {
+    width: 38px;
+    height: 38px;
+
+    font-size: 18px;
+  }
+
+  .alert-title {
+    font-size: 14px;
+  }
+
+  .alert-message {
+    font-size: 12px;
+  }
+
+}
+</style>
+<body>
+ <div class="alert-banner" id="alertBanner">
+
+  <div class="alert-icon">
+    ✓
+  </div>
+
+  <div class="alert-content">
+    <div class="alert-title">Success!</div>
+    <div class="alert-message">
+      Your changes have been saved successfully.
+    </div>
+  </div>
+
+  <button class="close-btn" id="closeBtn">
+    ×
+  </button>
+
+</div>
+
+<script> 
+    let banner = document.querySelector(".alert-banner");
+    let count = 3;
+setInterval(()=>{
+    if(count <= 3){
+        count--;
+        banner.style.display = "none";
+    }
+},3000);
+
+</script>
+</body>
+</html>

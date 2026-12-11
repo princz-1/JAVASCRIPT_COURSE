@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email & Password Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--
+    <form>
+        <input  id="name" type="text" placeholder="Name">
+        <div id="hide">
+            <br>
+            <small>your name should be greater then 2 character</small>
+        </div>
+        <br><br>
+        <input type="email" placeholder="email">
+        <br><br>
+        <input type="Password" placeholder="Password">
+        <br><br>
+        <select>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="others">others</option>
+        </select>
+        <br><br>
+        <textarea placeholder="Tell us about you...."></textarea>
+        <br><br>
+        <input type="submit">
+    </form>
+    -->
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+    <div class="background-shape shape-three"></div>
+
+    <div class="container">
+
+        <form class="validation-form">
+
+            <div class="form-icon">
+                ✨
+            </div>
+
+            <h2>Welcome Back</h2>
+
+            <p class="subtitle">Enter your details to continue</p>
+
+            <div class="input-group">
+
+                <label for="email">Email Address</label>
+
+                <div class="input-wrapper">
+                    <span class="input-icon">✉</span>
+
+                    <input
+                        autocomplete="off"
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                    >
+                </div>
+
+                <small class="error" id="emailError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="password">Password</label>
+
+                <div class="input-wrapper">
+                    <span class="input-icon">🔒</span>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                    >
+                </div>
+
+                <small class="error" id="passwordError"></small>
+
+            </div>
+
+            <button type="submit" id="validateBtn">
+                <span>Validate</span>
+                <span class="button-arrow">→</span>
+            </button>
+
+        </form>
+
+        <div id="resultMessage"></div>
+
+    </div>
+
+    <div class="confetti confetti-one"></div>
+    <div class="confetti confetti-two"></div>
+    <div class="confetti confetti-three"></div>
+    <div class="confetti confetti-four"></div>
+    <div class="confetti confetti-five"></div>
+    <div class="confetti confetti-six"></div>
+    <div class="confetti confetti-seven"></div>
+    <div class="confetti confetti-eight"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User - Team Profiles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="form-container">
+        <h2>Add User</h2>
+
+        <form id="userForm">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="role">Role</label>
+                <input type="text" id="role" required>
+            </div>
+
+            <div class="form-group">
+                <label for="bio">Bio</label>
+                <textarea id="bio" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="photo">Photo URL</label>
+                <input type="url" id="photo" required>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </section>
+
+    <section class="users-container" id="usersContainer">
+         
+    </section>
+   <script src="script.js"></script>
+
+</body>
+</html>
